@@ -1,0 +1,7 @@
+{
+  "title": "Code Review on Agent Stop",
+  "description": "Auto-review when agent finishes implementation work",
+  "event": "onAgentStop",
+  "actionType": "prompt",
+  "instructions": "Review the changes you just made. Check for: hardcoded secrets, missing error handling, mutation of existing objects, functions over 50 lines, missing type hints, missing tests. Report any CRITICAL or HIGH issues."
+}
